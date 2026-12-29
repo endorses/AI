@@ -159,6 +159,7 @@ Distinguish the model runtime from the chat interface. A locally installed appli
 - [FLUX Video](https://bfl.ai/models/flux-3-video) - Black Forest Labs' hosted video generation models.
 - [Hedra](https://www.hedra.com/) - Character and avatar video creation.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - Video generation and editing with Luma's Ray models.
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 
 ### Local video models
 
